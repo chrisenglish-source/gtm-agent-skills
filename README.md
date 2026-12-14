@@ -4,7 +4,7 @@ Reusable AI agent skills for B2B go-to-market: outbound, CRM and pipeline ops, a
 
 A **skill** is a saved instruction file (`SKILL.md`) that tells an AI agent exactly how to do one job: when to use it, the inputs it needs, the step-by-step workflow, and what it should hand back. Prompts get you a one-off answer. Skills lock in structure, taste and brand consistency every time.
 
-38 skills, grouped by job.
+39 skills, grouped by job. Some entries are link only (SOURCE.md, no SKILL.md).
 
 ### GTM & Sales Ops (`gtm/`)
 
@@ -19,6 +19,10 @@ A **skill** is a saved instruction file (`SKILL.md`) that tells an AI agent exac
 - [`signal-based-lead-finder`](gtm/signal-based-lead-finder/SKILL.md): Find in-market prospects on X/LinkedIn who are publicly describing the problem you solve, score them, and draft helpful (non-salesy) replies for human review.
 - [`signal-based-linkedin-outreach`](gtm/signal-based-linkedin-outreach/SKILL.md): Run LinkedIn outreach to buyers who are already active in your market (engaging with competitors, influencers, or posting that they need help), with human-written first messages that lead with something useful.
 - [`win-back-roster`](gtm/win-back-roster/SKILL.md): Pick former customers worth a win-back check-in and draft unsent, non-pitchy emails from their CRM history.
+- [`cold-email-outbound`](gtm/cold-email-outbound/SKILL.md): Plan and draft a B2B cold email sequence (opener plus day 3 and day 7 follow-ups) with deliverability, list hygiene and compliance checks. Drafts only.
+- [`crawl4ai`](gtm/crawl4ai/SOURCE.md) (link only): Open-source crawler for turning public company sites and directories into text for lead research.
+- [`firecrawl`](gtm/firecrawl/SOURCE.md) (link only): Scraping and extraction API, with ISC-licensed lead-gen skills in firecrawl/skills. Needs paid API keys.
+- [`n8n-cold-email`](gtm/n8n-cold-email/SOURCE.md) (link only): n8n workflow automation and its cold-email writing skill, linked because of its license.
 
 ### AEO (Answer Engine Optimization) & Search (`aeo/`)
 
